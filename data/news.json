@@ -4,8 +4,8 @@
   "provider": "AllAfrica country RSS feeds",
   "provider_url": "https://allafrica.com/misc/tools/rss.html",
   "status": "ok",
-  "checked_at_utc": "2026-12-12T21:02:03.123831Z",
-  "last_success_at_utc": "2026-12-12T21:02:03.123831Z",
+  "checked_at_utc": "2026-12-13T20:21:51.347466Z",
+  "last_success_at_utc": "2026-12-13T20:21:51.347466Z",
   "lookback_days": 30,
   "country_status": {
     "AGO": {
@@ -15,8 +15,8 @@
       "stored_records": 0
     },
     "SEN": {
-      "checked_at_utc": "2026-12-12T21:02:03.123831Z",
-      "last_success_at_utc": "2026-12-12T21:02:03.123831Z",
+      "checked_at_utc": "2026-12-13T20:21:51.347466Z",
+      "last_success_at_utc": "2026-12-13T20:21:51.347466Z",
       "status": "ok",
       "matched_recently": 0,
       "stored_records": 4,
