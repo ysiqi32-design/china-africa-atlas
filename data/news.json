@@ -4,8 +4,8 @@
   "provider": "AllAfrica country RSS feeds",
   "provider_url": "https://allafrica.com/misc/tools/rss.html",
   "status": "ok",
-  "checked_at_utc": "2026-12-25T12:36:59.096666Z",
-  "last_success_at_utc": "2026-12-25T12:36:59.096666Z",
+  "checked_at_utc": "2026-12-26T11:55:56.109664Z",
+  "last_success_at_utc": "2026-12-26T11:55:56.109664Z",
   "lookback_days": 30,
   "country_status": {
     "AGO": {
@@ -15,11 +15,11 @@
       "stored_records": 0
     },
     "SEN": {
-      "checked_at_utc": "2026-12-25T12:36:59.096666Z",
-      "last_success_at_utc": "2026-12-25T12:36:59.096666Z",
+      "checked_at_utc": "2026-12-26T11:55:56.109664Z",
+      "last_success_at_utc": "2026-12-26T11:55:56.109664Z",
       "status": "ok",
-      "matched_recently": 0,
-      "stored_records": 4,
+      "matched_recently": 1,
+      "stored_records": 5,
       "feeds_succeeded": 2,
       "feeds_expected": 2,
       "error": null
@@ -27,6 +27,24 @@
   },
   "countries": {
     "SEN": [
+      {
+        "id": "da7a6210c32e0de0634d",
+        "country": "SEN",
+        "title": "La Chine et le pays prévoient de renforcer leur coopération en 2027",
+        "url": "https://fr.allafrica.com/stories/202612250211.html",
+        "domain": "fr.allafrica.com",
+        "publisher": "",
+        "detected_at_utc": "2026-12-25T21:37:56Z",
+        "first_seen_at_utc": "2026-12-26T11:56:04.485396Z",
+        "language": "fr",
+        "source_index": "AllAfrica RSS",
+        "source_feed": "https://fr.allafrica.com/tools/headlines/rdf/senegal/headlines.rdf",
+        "verification": "unverified_discovery",
+        "relevance": "headline_keyword_match",
+        "modules": [
+          "general"
+        ]
+      },
       {
         "id": "5c9badefbc36b18351fd",
         "country": "SEN",
